@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tia Julia | Atendente Terapêutica</title>
-<meta name="description" content="Júlia Santos, a Tia Julia: Atendente Terapêutica e graduanda em Psicologia. Acompanhamento infantil individualizado, com supervisão profissional, em atendimento domiciliar ou clínico.">
+<meta name="description" content="Júlia Santos, a Tia Julia: Atendente Terapêutica e graduanda em Psicologia. Acompanhamento infantil individualizado, com supervisão profissional, com atendimentos em casa, na escola ou na clínica.">
 <meta name="theme-color" content="#FCF8F6">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://attiajulia.com.br/">
@@ -185,8 +185,8 @@ section + section,.hero + section{border-top:1px solid var(--line)}
 }
 .notice{margin-top:2rem;padding:1.5rem;border-radius:20px;background:var(--white);border:1px solid var(--line)}
 .notice h3{font-size:1.2rem;margin:0 0 1rem}
-.where{list-style:none;margin:0 0 1.1rem;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
-.where li{display:flex;align-items:center;gap:.65rem;padding:.7rem .8rem;border-radius:14px;background:var(--paper);font-weight:500;font-size:.97rem}
+.where{list-style:none;margin:0 0 1.1rem;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+.where li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:.5rem;padding:.9rem .4rem .8rem;border-radius:14px;background:var(--paper);font-weight:500;font-size:.93rem;line-height:1.2}
 .where .ic{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none;background:var(--bg)}
 .where svg{width:20px;height:20px;fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .notice p{margin:0;font-size:.95rem;color:var(--soft);line-height:1.6}
@@ -354,6 +354,7 @@ footer{padding:2.5rem 0 calc(2rem + env(safe-area-inset-bottom,0px));border-top:
         <h3>Onde acontecem os atendimentos?</h3>
         <ul class="where">
           <li><span class="ic" style="--bg:#FBE4EC"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5"/><path d="M6 10v9h12v-9"/><path d="M10 19v-5h4v5"/></svg></span>Em casa</li>
+          <li><span class="ic" style="--bg:#FCEFCF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 5l9 5"/><path d="M5 9.5V19h14V9.5"/><path d="M10 19v-4h4v4"/><circle cx="12" cy="10.5" r="1.6"/></svg></span>Na escola</li>
           <li><span class="ic" style="--bg:#DDF0F0"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2"/><path d="M12 8v4M10 10h4"/><path d="M10 20v-3h4v3"/></svg></span>Na clínica</li>
         </ul>
         <p>Para agendamentos e orçamentos, fale com as <a class="link" href="#clinicas">clínicas parceiras</a>.</p>
