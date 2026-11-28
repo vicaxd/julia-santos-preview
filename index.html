@@ -162,7 +162,7 @@ section + section,.hero + section{border-top:1px solid var(--line)}
   .about-photos{grid-column:1;grid-row:2;display:block;position:relative;aspect-ratio:100/150}
   .about-photos .col{display:contents}
   .about-photos .p-estudo,.about-photos .p-sala{display:none}
-  .about-photos .p-retrato{position:absolute;left:0;top:0;width:84%;height:64%;aspect-ratio:auto;border-radius:999px 999px 22px 22px;object-position:50% 15%}
+  .about-photos .p-retrato{position:absolute;left:0;top:0;width:84%;height:64%;aspect-ratio:auto;border-radius:50% 50% 22px 22px / 34% 34% 22px 22px;object-position:50% 15%}
   .about-photos .p-tapete{position:absolute;right:0;bottom:0;width:64%;height:auto;aspect-ratio:1;border-radius:50%;border:5px solid var(--paper);box-shadow:0 14px 26px -12px rgba(75,58,50,.35);object-position:45% 55%;z-index:2}
   .about-text{display:contents}
   .about-text h2{grid-column:1 / -1;grid-row:1;margin:0 0 1rem}
@@ -250,6 +250,15 @@ section + section,.hero + section{border-top:1px solid var(--line)}
 @media (min-width:860px){
   .contact-grid{grid-template-columns:5fr 7fr;gap:5rem;align-items:center}
   .contact-photo{width:100%;max-width:400px}
+}
+@media (max-width:859px){
+  .contact-grid{grid-template-columns:40% 1fr;column-gap:1.1rem;row-gap:0;align-items:center}
+  .contact-photo{grid-column:1;grid-row:1;width:100%;border-radius:50% 50% 20px 20px / 40% 40% 20px 20px}
+  .contact-photo img{border-radius:inherit}
+  .contact-body{display:contents}
+  .contact-body h2{grid-column:2;grid-row:1;margin:0;font-size:clamp(1.6rem,7vw,2rem);line-height:1.1}
+  .contact-body > :not(h2){grid-column:1 / -1}
+  .contact-body > .muted{margin-top:1.5rem}
 }
 
 /* rodapé */
@@ -420,7 +429,7 @@ footer{padding:2.5rem 0 calc(2rem + env(safe-area-inset-bottom,0px));border-top:
 <section id="contato" class="contact-sec">
   <div class="wrap contact-grid">
     <div class="contact-photo"><img src="img/contato.jpg" alt="Tia Julia sorrindo, sentada à mesa da sala de atendimento" width="1006" height="1508" loading="lazy"></div>
-    <div>
+    <div class="contact-body">
     <h2>Se quiser conversar e saber mais, <span style="white-space:nowrap">me chama</span></h2>
     <p class="muted">Escreve aqui embaixo e a mensagem chega direto no meu WhatsApp.</p>
     <form class="contact" onsubmit="return false">
