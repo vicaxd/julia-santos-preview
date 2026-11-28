@@ -109,6 +109,8 @@ section + section,.hero + section{border-top:1px solid var(--line)}
 .stroke path{fill:none;stroke-width:2.2;stroke-linecap:round}
 .role{font-size:1.1rem;margin:0 auto 2rem;max-width:40ch}
 .role strong{font-weight:600}
+@media (max-width:959px){.role{font-size:.95rem;line-height:1.65;max-width:none;text-wrap:balance}}
+@media (max-width:379px){.role{font-size:.88rem}}
 .actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1rem 1.75rem}
 .stage{position:relative;display:flex;justify-content:center;align-items:center;margin:clamp(2.5rem,5vw,3.5rem) auto 0;max-width:900px;padding:0 var(--gut);height:clamp(300px,52vw,500px)}
 .stage figure{margin:0;border-radius:22px;overflow:hidden;background:#F3E6DF;box-shadow:0 18px 40px -18px rgba(75,58,50,.35)}
